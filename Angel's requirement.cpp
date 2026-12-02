@@ -7,10 +7,6 @@ int main()
     cout << "                                             Alumni Association Record System" << endl;
     cout << endl << endl;
 
-    int Graduates;
-    int Different_majors;
-    string Career;
-
     cout << "[1]" << " " << "Total Graduates" << endl;
     cout << "[2]" << " " << "Career Updates" << endl;
     cout << "[3]" << " " << "Majors and Batch Report List" << endl;
